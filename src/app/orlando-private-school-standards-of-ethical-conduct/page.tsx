@@ -109,7 +109,6 @@ export default function EthicalConductPage() {
                 }]
               }
             ]}
-            useInvertedBackground={false}
           />
         </div>
 
