@@ -15,7 +15,7 @@ export default function EthicalConductPage() {
     { name: "Student Life", id: "#student-life" },
     { name: "Tuition", id: "#tuition" },
     { name: "Ethical Conduct", id: "/orlando-private-school-standards-of-ethical-conduct" },
-    { name: "File", id: "/file" },
+    
     { name: "Contact", id: "#contact-us" }
   ];
 
@@ -28,7 +28,7 @@ export default function EthicalConductPage() {
         { label: "Admissions", href: "#admissions" },
         { label: "Tuition", href: "#tuition" },
         { label: "Ethical Conduct", href: "/orlando-private-school-standards-of-ethical-conduct" },
-        { label: "File", href: "/file" },
+        
         { label: "Contact", href: "#contact-us" }
       ]
     },
