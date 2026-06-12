@@ -45,6 +45,9 @@ export default function LandingPage() {
         {
           name: "Tuition",          id: "#tuition"},
         {
+          name: "Ethical Conduct", id: "/orlando-private-school-standards-of-ethical-conduct"
+        },
+        {
           name: "File",          id: "/file"
         },
         {
@@ -299,6 +302,9 @@ export default function LandingPage() {
               label: "Admissions",              href: "#admissions"},
             {
               label: "Tuition",              href: "#tuition"},
+            {
+              label: "Ethical Conduct", href: "/orlando-private-school-standards-of-ethical-conduct"
+            },
             {
               label: "File",              href: "/file"
             },
