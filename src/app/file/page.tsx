@@ -45,7 +45,7 @@ export default function FilePage() {
               {
                 name: "Contact",                id: "#contact-us"},
             ]}
-            logoSrc="http://img.b2bpic.net/free-photo/delaware-flag-with-banner_187299-35477.jpg"
+            logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781280475295-len51mi1.png"
             logoAlt="Orlando Private School Logo"
             brandName="Orlando Private School"
             button={{
@@ -105,7 +105,7 @@ export default function FilePage() {
                 ],
               },
             ]}
-            logoSrc="http://img.b2bpic.net/free-photo/delaware-flag-with-banner_187299-35477.jpg"
+            logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781280475295-len51mi1.png"
             logoAlt="Orlando Private School Logo"
             logoText="Orlando Private School"
             copyrightText="© 2024 Orlando Private School. All rights reserved."
