@@ -209,17 +209,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "gallery-1",          name: "Creative Minds",          price: "Art Class",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Students painting in an art class"},
+          id: "gallery-1",          name: "Creative Minds",          price: "Art Class",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png?_wi=1",          imageAlt: "Students painting in an art class"},
         {
-          id: "gallery-2",          name: "Future Innovators",          price: "Robotics Club",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Children building robots in a robotics club"},
+          id: "gallery-2",          name: "Future Innovators",          price: "Robotics Club",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png?_wi=2",          imageAlt: "Children building robots in a robotics club"},
         {
-          id: "gallery-3",          name: "On the Field",          price: "Soccer Practice",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Students playing soccer on a school field"},
+          id: "gallery-3",          name: "On the Field",          price: "Soccer Practice",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png?_wi=3",          imageAlt: "Students playing soccer on a school field"},
         {
-          id: "gallery-4",          name: "Engaged Learners",          price: "Classroom Activity",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Happy students participating in a classroom activity"},
+          id: "gallery-4",          name: "Engaged Learners",          price: "Classroom Activity",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png?_wi=4",          imageAlt: "Happy students participating in a classroom activity"},
         {
-          id: "gallery-5",          name: "Musical Talent",          price: "School Band",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Students playing instruments in the school band"},
+          id: "gallery-5",          name: "Musical Talent",          price: "School Band",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png?_wi=5",          imageAlt: "Students playing instruments in the school band"},
         {
-          id: "gallery-6",          name: "Library Exploration",          price: "Reading Time",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Children reading books in the school library"},
+          id: "gallery-6",          name: "Library Exploration",          price: "Reading Time",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png?_wi=6",          imageAlt: "Children reading books in the school library"},
       ]}
       title="A Glimpse into Campus Life"
       description="Explore the vibrant daily life at Orlando Private School through our photo gallery, showcasing happy students, engaging activities, and our beautiful campus."
@@ -231,15 +231,15 @@ export default function LandingPage() {
       useInvertedBackground={true}
       testimonials={[
         {
-          id: "1",          name: "Sarah J., Parent",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Photo of Sarah J., a happy parent"},
+          id: "1",          name: "Sarah J., Parent",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png?_wi=7",          imageAlt: "Photo of Sarah J., a happy parent"},
         {
-          id: "2",          name: "Michael C., Parent",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Photo of Michael C., a satisfied parent"},
+          id: "2",          name: "Michael C., Parent",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png?_wi=8",          imageAlt: "Photo of Michael C., a satisfied parent"},
         {
-          id: "3",          name: "Emily R., Guardian",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Photo of Emily R., a supportive guardian"},
+          id: "3",          name: "Emily R., Guardian",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png?_wi=9",          imageAlt: "Photo of Emily R., a supportive guardian"},
         {
-          id: "4",          name: "David K., Alumnus",          imageAlt: "Photo of David K., a successful alumnus",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png"},
+          id: "4",          name: "David K., Alumnus",          imageAlt: "Photo of David K., a successful alumnus",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png?_wi=10"},
         {
-          id: "5",          name: "Jessica L., Parent",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Photo of Jessica L., a happy parent"},
+          id: "5",          name: "Jessica L., Parent",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png?_wi=11",          imageAlt: "Photo of Jessica L., a happy parent"},
       ]}
       cardTitle="Hear From Our Community"
       cardTag="Trusted Voices"
