@@ -53,7 +53,7 @@ export default function LandingPage() {
         {
           name: "Contact",          id: "#contact-us"},
       ]}
-      logoSrc="http://img.b2bpic.net/free-photo/delaware-flag-with-banner_187299-35477.jpg"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png"
       logoAlt="Orlando Private School Logo"
       brandName="Orlando Private School"
       button={{
@@ -209,17 +209,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "gallery-1",          name: "Creative Minds",          price: "Art Class",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-kids-painting-together_23-2149027436.jpg",          imageAlt: "Students painting in an art class"},
+          id: "gallery-1",          name: "Creative Minds",          price: "Art Class",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Students painting in an art class"},
         {
-          id: "gallery-2",          name: "Future Innovators",          price: "Robotics Club",          imageSrc: "http://img.b2bpic.net/free-photo/girl-with-her-dads-enjoying-family-trip_23-2149503858.jpg",          imageAlt: "Children building robots in a robotics club"},
+          id: "gallery-2",          name: "Future Innovators",          price: "Robotics Club",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Children building robots in a robotics club"},
         {
-          id: "gallery-3",          name: "On the Field",          price: "Soccer Practice",          imageSrc: "http://img.b2bpic.net/free-photo/closeup-photo-basketball-ball-with-girl-sitting-plastic-orange-penny-shortboard-asphalt_158538-13662.jpg",          imageAlt: "Students playing soccer on a school field"},
+          id: "gallery-3",          name: "On the Field",          price: "Soccer Practice",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Students playing soccer on a school field"},
         {
-          id: "gallery-4",          name: "Engaged Learners",          price: "Classroom Activity",          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-happy-couple-playing-chess_23-2149293631.jpg",          imageAlt: "Happy students participating in a classroom activity"},
+          id: "gallery-4",          name: "Engaged Learners",          price: "Classroom Activity",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Happy students participating in a classroom activity"},
         {
-          id: "gallery-5",          name: "Musical Talent",          price: "School Band",          imageSrc: "http://img.b2bpic.net/free-photo/young-man-writing-notebook-study-session_23-2149285396.jpg",          imageAlt: "Students playing instruments in the school band"},
+          id: "gallery-5",          name: "Musical Talent",          price: "School Band",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Students playing instruments in the school band"},
         {
-          id: "gallery-6",          name: "Library Exploration",          price: "Reading Time",          imageSrc: "http://img.b2bpic.net/free-photo/sporty-girl-scores-goal-into-goal-football-concept-girl-football-field_169016-68262.jpg",          imageAlt: "Children reading books in the school library"},
+          id: "gallery-6",          name: "Library Exploration",          price: "Reading Time",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Children reading books in the school library"},
       ]}
       title="A Glimpse into Campus Life"
       description="Explore the vibrant daily life at Orlando Private School through our photo gallery, showcasing happy students, engaging activities, and our beautiful campus."
@@ -231,15 +231,15 @@ export default function LandingPage() {
       useInvertedBackground={true}
       testimonials={[
         {
-          id: "1",          name: "Sarah J., Parent",          imageSrc: "http://img.b2bpic.net/free-photo/selfie-portrait-schoolgirl_23-2148203772.jpg",          imageAlt: "Photo of Sarah J., a happy parent"},
+          id: "1",          name: "Sarah J., Parent",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Photo of Sarah J., a happy parent"},
         {
-          id: "2",          name: "Michael C., Parent",          imageSrc: "http://img.b2bpic.net/free-photo/tutor-teach-young-student_23-2148511023.jpg",          imageAlt: "Photo of Michael C., a satisfied parent"},
+          id: "2",          name: "Michael C., Parent",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Photo of Michael C., a satisfied parent"},
         {
-          id: "3",          name: "Emily R., Guardian",          imageSrc: "http://img.b2bpic.net/free-photo/young-female-showing-winner-gesture-graduate-uniform-looking-blissful_176474-82403.jpg",          imageAlt: "Photo of Emily R., a supportive guardian"},
+          id: "3",          name: "Emily R., Guardian",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Photo of Emily R., a supportive guardian"},
         {
-          id: "4",          name: "David K., Alumnus",          imageAlt: "Photo of David K., a successful alumnus",          imageSrc: "http://img.b2bpic.net/free-photo/fathers-day-concept-with-daughter_23-2147805447.jpg"},
+          id: "4",          name: "David K., Alumnus",          imageAlt: "Photo of David K., a successful alumnus",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png"},
         {
-          id: "5",          name: "Jessica L., Parent",          imageSrc: "http://img.b2bpic.net/free-photo/group-activists-friends-collecting-plastic-waste-park-environmental-conservation_1153-4029.jpg",          imageAlt: "Photo of Jessica L., a happy parent"},
+          id: "5",          name: "Jessica L., Parent",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png",          imageAlt: "Photo of Jessica L., a happy parent"},
       ]}
       cardTitle="Hear From Our Community"
       cardTag="Trusted Voices"
@@ -325,7 +325,7 @@ export default function LandingPage() {
           ],
         },
       ]}
-      logoSrc="http://img.b2bpic.net/free-photo/delaware-flag-with-banner_187299-35477.jpg"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ETSYg6nElnC2XrpoMEFXkGgJGI/uploaded-1781288946254-b2o2qb8m.png"
       logoAlt="Orlando Private School Logo"
       logoText="Orlando Private School"
       copyrightText="© 2024 Orlando Private School. All rights reserved."
