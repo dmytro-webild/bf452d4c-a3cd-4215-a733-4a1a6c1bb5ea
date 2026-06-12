@@ -47,9 +47,7 @@ export default function LandingPage() {
         {
           name: "Ethical Conduct", id: "/orlando-private-school-standards-of-ethical-conduct"
         },
-        {
-          name: "File",          id: "/file"
-        },
+        
         {
           name: "Contact",          id: "#contact-us"},
       ]}
@@ -305,9 +303,7 @@ export default function LandingPage() {
             {
               label: "Ethical Conduct", href: "/orlando-private-school-standards-of-ethical-conduct"
             },
-            {
-              label: "File",              href: "/file"
-            },
+            
             {
               label: "Contact",              href: "#contact-us"},
           ],
